@@ -27,11 +27,7 @@ O artigo aborda:
 .
 ├── README.md
 ├── prompts/
-│   ├── 01-pesquisa-e-planejamento.md
-│   ├── 02-desenvolvimento-do-artigo.md
-│   ├── 03-exemplos-praticos.md
-│   ├── 04-orientacao-de-carreira.md
-│   └── 05-revisao-e-aprimoramento.md
+│   ├── 01-prompts.md
 └── imagens/
     ├── capa-artigo.png
     └── ilustracoes/
